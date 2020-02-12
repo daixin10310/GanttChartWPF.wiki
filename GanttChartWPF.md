@@ -2,6 +2,11 @@ Gantt Chart for WPF
 
 Line Chart for WPF
 
+![](https://raw.githubusercontent.com/wiki/daixn10310/GanttChartWPF/1.png)
+![](https://raw.githubusercontent.com/wiki/daixn10310/GanttChartWPF/2.png)
+![](https://raw.githubusercontent.com/wiki/daixn10310/GanttChartWPF/3.png)
+![](https://raw.githubusercontent.com/wiki/daixn10310/GanttChartWPF/4.png)
+![](https://raw.githubusercontent.com/wiki/daixn10310/GanttChartWPF/5.png)
 
 
 术中检测图（多图合一）
